@@ -33,6 +33,7 @@
       "series": "3.5",
       "title": "3.5.x upstream versions",
       "versions": [
+        "3.5.10",
         "3.5.9",
         "3.5.8",
         "3.5.7",
