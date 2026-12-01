@@ -35,7 +35,7 @@ Both Intel (`x86_64`) and Apple Silicon (`arm64`) architectures are supported wh
 
 Supported OpenSSL 4.1.x upstream versions: [4.1.0](https://github.com/apotocki/openssl-iosx/tree/4.1.0)
 
-Supported OpenSSL 4.0.x upstream versions: [4.0.3](https://github.com/apotocki/openssl-iosx/tree/4.0.3), [4.0.2](https://github.com/apotocki/openssl-iosx/tree/4.0.2), [4.0.1](https://github.com/apotocki/openssl-iosx/tree/4.0.1), [4.0.0](https://github.com/apotocki/openssl-iosx/tree/4.0.0)
+Supported OpenSSL 4.0.x upstream versions: [4.0.4](https://github.com/apotocki/openssl-iosx/tree/4.0.4), [4.0.3](https://github.com/apotocki/openssl-iosx/tree/4.0.3), [4.0.2](https://github.com/apotocki/openssl-iosx/tree/4.0.2), [4.0.1](https://github.com/apotocki/openssl-iosx/tree/4.0.1), [4.0.0](https://github.com/apotocki/openssl-iosx/tree/4.0.0)
 
 Supported OpenSSL 3.6.x upstream versions: [3.6.5](https://github.com/apotocki/openssl-iosx/tree/3.6.5), [3.6.4](https://github.com/apotocki/openssl-iosx/tree/3.6.4), [3.6.3](https://github.com/apotocki/openssl-iosx/tree/3.6.3), [3.6.2](https://github.com/apotocki/openssl-iosx/tree/3.6.2), [3.6.1](https://github.com/apotocki/openssl-iosx/tree/3.6.1), [3.6.0](https://github.com/apotocki/openssl-iosx/tree/3.6.0)
 
