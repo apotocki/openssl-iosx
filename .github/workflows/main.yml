@@ -4,7 +4,7 @@ on:
     types: [published]
   push:
     tags:
-        - 3.5.9**
+        - 3.5.10**
   workflow_dispatch:
 jobs:
   Build:
