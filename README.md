@@ -33,7 +33,7 @@ Both Intel (`x86_64`) and Apple Silicon (`arm64`) architectures are supported wh
 
 ## Supported OpenSSL Versions
 
-Supported OpenSSL 4.1.x upstream versions: [4.1.0](https://github.com/apotocki/openssl-iosx/tree/4.1.0)
+Supported OpenSSL 4.1.x upstream versions: [4.1.1](https://github.com/apotocki/openssl-iosx/tree/4.1.1), [4.1.0](https://github.com/apotocki/openssl-iosx/tree/4.1.0)
 
 Supported OpenSSL 4.0.x upstream versions: [4.0.4](https://github.com/apotocki/openssl-iosx/tree/4.0.4), [4.0.3](https://github.com/apotocki/openssl-iosx/tree/4.0.3), [4.0.2](https://github.com/apotocki/openssl-iosx/tree/4.0.2), [4.0.1](https://github.com/apotocki/openssl-iosx/tree/4.0.1), [4.0.0](https://github.com/apotocki/openssl-iosx/tree/4.0.0)
 
@@ -200,10 +200,10 @@ Add the following to your `Podfile`:
 
 ```ruby
 use_frameworks!
-pod 'openssl-iosx', '~> 4.1.0', :source => 'https://github.com/apotocki/cocoapods-specs.git'
+pod 'openssl-iosx', '~> 4.1.1', :source => 'https://github.com/apotocki/cocoapods-specs.git'
 # or pin to a specific tag
-# tags are formatted as <openssl_version>.<package_patch>, e.g. 4.1.0.2
-# pod 'openssl-iosx', :git => 'https://github.com/apotocki/openssl-iosx', :tag => '4.1.0.2'
+# tags are formatted as <openssl_version>.<package_patch>, e.g. 4.1.1.0
+# pod 'openssl-iosx', :git => 'https://github.com/apotocki/openssl-iosx', :tag => '4.1.1.0'
 ```    
 
 New versions are published to the [apotocki/cocoapods-specs](https://github.com/apotocki/cocoapods-specs) spec repo, because CocoaPods Trunk becomes read-only on December 2, 2026; `:source` makes CocoaPods take the pod from there.

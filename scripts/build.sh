@@ -6,7 +6,7 @@ set -euo pipefail
 THREAD_COUNT=$(sysctl hw.ncpu | awk '{print $2}')
 HOST_ARC=$( uname -m )
 XCODE_ROOT=$( xcode-select -print-path )
-OPENSSL_VER=openssl-4.1.0
+OPENSSL_VER=openssl-4.1.1
 MACOSX_VERSION_ARM=12.3
 MACOSX_VERSION_X86_64=12.0
 IOS_VERSION=15.0
