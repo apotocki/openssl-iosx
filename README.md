@@ -1,9 +1,9 @@
 
-## OpenSSL 4.0.3 for Apple Platforms
+## OpenSSL 4.0.4 for Apple Platforms
 
-> **OpenSSL is now available through [otok](https://otok-dev.github.io/)**, which builds it from source on your machine for the platforms of your app: see [Using otok](https://github.com/apotocki/openssl-iosx/blob/master/README.md#using-otok-recommended) in the `master` branch. otok provides the current versions of OpenSSL; this branch keeps the build scripts of OpenSSL 4.0.3.
+> **OpenSSL is now available through [otok](https://otok-dev.github.io/)**, which builds it from source on your machine for the platforms of your app: see [Using otok](https://github.com/apotocki/openssl-iosx/blob/master/README.md#using-otok-recommended) in the `master` branch. otok provides the current versions of OpenSSL; this branch keeps the build scripts of OpenSSL 4.0.4.
 
-This branch contains build scripts for producing OpenSSL static libraries packaged as XCFrameworks for Apple platforms, based on the **upstream OpenSSL 4.0.3 release**.
+This branch contains build scripts for producing OpenSSL static libraries packaged as XCFrameworks for Apple platforms, based on the **upstream OpenSSL 4.0.4 release**.
 
 This repository **does not contain precompiled OpenSSL binaries**.  
 Precompiled artifacts are published separately via **GitHub Releases**.
@@ -14,7 +14,7 @@ The OpenSSL source code is fetched from the official upstream repository:
 
 [https://github.com/openssl/openssl](https://github.com/openssl/openssl)
 
-using the corresponding upstream tag (for example `openssl-4.0.3`).
+using the corresponding upstream tag (for example `openssl-4.0.4`).
 
 ---
 
@@ -64,7 +64,7 @@ Both Intel (`x86_64`) and Apple Silicon (`arm64`) architectures are supported wh
 
 ```bash
 # clone the repository at the required OpenSSL version
-git clone -b 4.0.3 https://github.com/apotocki/openssl-iosx
+git clone -b 4.0.4 https://github.com/apotocki/openssl-iosx
 
 # build libraries
 cd openssl-iosx
@@ -121,10 +121,10 @@ Add the following to your `Podfile`:
 
 ```ruby
 use_frameworks!
-pod 'openssl-iosx', '~> 4.0.3', :source => 'https://github.com/apotocki/cocoapods-specs.git'
+pod 'openssl-iosx', '~> 4.0.4', :source => 'https://github.com/apotocki/cocoapods-specs.git'
 # or pin to a specific tag
-# tags are formatted as <openssl_version>.<package_patch>, e.g. 4.0.3.5
-# pod 'openssl-iosx', :git => 'https://github.com/apotocki/openssl-iosx', :tag => '4.0.3.5'
+# tags are formatted as <openssl_version>.<package_patch>, e.g. 4.0.4.0
+# pod 'openssl-iosx', :git => 'https://github.com/apotocki/openssl-iosx', :tag => '4.0.4.0'
 ```
 
 New versions are published to the [apotocki/cocoapods-specs](https://github.com/apotocki/cocoapods-specs) spec repo, because CocoaPods Trunk becomes read-only on December 2, 2026; `:source` makes CocoaPods take the pod from there.
@@ -141,7 +141,7 @@ pod install --verbose
 
 All binaries for this branch are built automatically using **GitHub Actions** and published via **GitHub Releases**.
 
-The presence of a GitHub Release for this OpenSSL version indicates a successful CI build for 4.0.3.
+The presence of a GitHub Release for this OpenSSL version indicates a successful CI build for 4.0.4.
 
 ---
 
@@ -159,7 +159,7 @@ Support is provided via **GitHub Issues**.
 
 When reporting a problem, please include:
 
-* OpenSSL version: 4.0.3
+* OpenSSL version: 4.0.4
 * Target platform(s)
 * Build command and environment details
 
